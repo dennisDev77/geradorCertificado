@@ -1,0 +1,9 @@
+{
+  "files.exclude": {
+    "node_modules": true,
+    ".angular": true,
+    "**/.hg": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true
+  }
+}
